@@ -1,0 +1,28 @@
+++<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+++  <rect width="1200" height="630" fill="#0f3d2e" />
+++  <defs>
+++    <linearGradient id="g" x1="0" x2="1">
+++      <stop offset="0" stop-color="#0f3d2e" />
+++      <stop offset="1" stop-color="#123f2f" />
+++    </linearGradient>
+++  </defs>
+++  <g>
+++    <!-- Emblem: stylized hook + wave -->
+++    <g transform="translate(95,95) scale(1.3)">
+++      <rect x="0" y="0" width="350" height="350" rx="32" fill="#fbbf24" />
+++      <g transform="translate(45,45)">
+++        <path d="M120 40 C 90 40, 60 80, 80 120 C 96 152, 160 170, 200 160 C 240 150, 240 120, 220 100 C 200 80, 160 70, 140 82" fill="#0f3d2e" />
+++        <circle cx="200" cy="120" r="10" fill="#0f3d2e" />
+++      </g>
+++    </g>
+++    <!-- Text -->
+++    <g transform="translate(480,200)">
+++      <text x="0" y="0" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="56" fill="#fbbf24">Клёвый Гид</text>
+++      <text x="0" y="72" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="28" fill="#ffffff">— умный подбор снастей и тактики</text>
+++    </g>
+++    <!-- Supporting tagline on the right -->
+++    <g transform="translate(480,320)">
+++      <text x="0" y="0" font-family="Inter, Arial, Helvetica, sans-serif" font-weight="500" font-size="20" fill="#E6F3EE">Подбор удилища, катушки, шнура и приманок под водоём и бюджет</text>
+++    </g>
+++  </g>
+++</svg>
